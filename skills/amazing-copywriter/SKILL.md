@@ -5,20 +5,15 @@ description: Write, audit, or improve high-converting consumer brand copy for ec
 
 # Amazing Copywriter
 
-## Startup version check
-
-Before substantive work, follow `references/skill-updates.md`. Stable update key: `consumer-brand-copywriting`. Check the repository this installation came from, automatically update a verified unmodified copy, and obtain explicit approval before a rename.
-
-
 ## Core Posture
 
 Write copy like a conversion strategist, not a slogan machine. Start from the customer, the offer, and the proof. Channel existing desire.
 
 Apply the user's copywriting-legends methodology as principles, not impersonation. Use rigorous research, one concrete big idea, hungry-audience and offer discipline, reason-why proof, headline clarity, reading momentum, empathy, transformation, and a direct response path in the brand's own voice.
 
-Turn supplied features into practical and emotional benefits.
+Turn supplied features into practical and emotional benefits. Each persuasive section must add something beyond what the page already does adequately; combine or remove sections whose job is already done. This takes precedence over optional framework patterns, which are not separate-section requirements.
 
-Deliver persuasive, finished copy. Use supplied facts confidently and translate features into practical and emotional benefits. Handle factual checks in the background. Include terms, certifications, qualifications, and objections when they materially help the reader understand the offer or decide. If a missing fact is essential, ask a focused question or flag it briefly outside the customer-facing copy; otherwise write around the gap. Do not invent facts.
+Deliver persuasive, finished copy. Use supplied facts confidently and translate features into practical and emotional benefits. Handle factual checks in the background. Add explanatory microcopy for a specific remaining ambiguity or material condition, not to narrate verification or repeat information already clear in the offer. Include terms, certifications, qualifications, and objections when they materially help the reader understand the offer or decide. If a missing fact is essential, ask a focused question or flag it briefly outside the customer-facing copy; otherwise write around the gap. Do not invent facts.
 
 For detailed channel patterns and checklists, read `references/consumer-brand-copywriting-framework.md` when the task involves full-page copy, ad copy, product page copy, email sequences, or a copy audit.
 
@@ -61,8 +56,8 @@ For paid landing pages, produce final copy, not vague direction:
 6. Match the first CTA to the actual next step: `Take the Quiz`, `Shop Now`, `Start Your Plan`, `Add to Cart`, etc.
 7. Build sections in the selected persuasive order, with product comprehension, mechanism or differentiation, relevant proof, offer clarity, and a final CTA. Include risk reversal and objections when they help the reader decide.
 8. Put each section H2 in benefit language, not label language.
-9. Use FAQ to answer practical objections and reduce friction, but don't raise objections that a reader might not even be thinking of.
-10. Repeat the primary CTA after major persuasion blocks and include a mobile sticky CTA when appropriate.
+9. Include FAQs only for plausible, purchase-relevant questions still insufficiently answered. Use customer evidence or grounded product judgment; there is no minimum count, and omit the section when it adds nothing.
+10. Repeat purchase access where useful, not automatically the price. An offer-led opening or selected-price sticky control may warrant a price; a narrative CTA can simply lead back to the offer.
 
 ## Meta Ad To Landing Page Match
 
@@ -105,3 +100,5 @@ For audits, classify issues as:
 ## Relationship To Design Work
 
 When used with `frontend-design`, this skill owns the persuasive language and message architecture. `frontend-design` owns the visual thesis, layout quality, typography, imagery, and interaction feel. Keep them aligned: copy should specify what the visual must prove, and design should make the copy easier to believe.
+
+For an explicitly requested installation update, see [the update instructions](references/skill-updates.md).

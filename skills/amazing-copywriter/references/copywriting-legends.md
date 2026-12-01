@@ -63,7 +63,7 @@ Make the central promise believable using the most appropriate available explana
 - technical proof: ingredients, materials, specs, testing, process, comparison data
 - authority proof: founder expertise, certifications, press, partners, experts
 - risk proof: guarantee, warranty, trial, returns, secure checkout
-- offer proof: transparent terms, savings math, contents, shipping, cancellation
+- offer proof: clear contents and material terms, with verified savings comparisons or shipping/cancellation details where they close a decision gap; these do not require separate passages
 
 ## Caples: Headline Clarity And Testing
 

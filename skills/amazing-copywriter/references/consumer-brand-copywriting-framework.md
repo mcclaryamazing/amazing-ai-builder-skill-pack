@@ -2,7 +2,7 @@
 
 This reference condenses the user's original *Ultimate Copywriting Guide for Consumer Brands V2*, which combines timeless direct-response principles with modern channel guidance.
 
-Use it as a workflow checklist, not as text to copy verbatim.
+Use it to select useful persuasion approaches, not as a checklist of page content or text to copy verbatim.
 
 Apply the Core Posture in `../SKILL.md`: deliver finished copy, handle factual checks in the background, and raise only essential missing facts outside customer-facing copy. The inputs and sequences below are options to adapt, not required sections or disclosures.
 
@@ -68,14 +68,14 @@ Section copy rules:
 - Keep body copy short and mobile-readable.
 - Make bullets feature-benefit pairs.
 - Put proof close to the claim it supports.
-- Use FAQ to answer practical objections and reduce friction, but don't raise objections that a reader might not even be thinking of.
-- Use final CTA copy that restates the core outcome and offer.
+- Apply the remaining-question FAQ selection rule in ../SKILL.md; an optional FAQ is not a required stage.
+- Use final CTA copy that renews the core outcome and leads to the offer; repeating purchase access does not require another price recap.
 
 CTA rules:
 
 - Use clear command verbs: `Shop Now`, `Add to Cart`, `Take the Quiz`, `Start Your Plan`, `Claim My Discount`.
 - Match the CTA to the real destination and offer.
-- Repeat CTA after major persuasion blocks.
+- Repeat purchase access where useful; apply the contextual price guidance in ../SKILL.md.
 - Add relevant, available friction reducers near the CTA when they help the reader decide; do not automatically add shipping, guarantee, or cancellation copy.
 
 ## Meta Ad Copy And Ad-To-LP Match
@@ -140,7 +140,7 @@ Bullet pattern:
 Upsell/AOV copy:
 
 - Explain complementarity, not just "buy more."
-- Tie bundle to a use case: spare, routine, gift, refill, complete set.
+- When not already clear, connect the bundle to a useful purpose: spare, routine, gift, refill or complete set.
 - Mention free-shipping thresholds truthfully if supplied.
 
 ## Email Copy
@@ -196,7 +196,7 @@ Use this before finalizing:
 - Does the hero match the ad or traffic source?
 - Does every feature become a benefit?
 - Is proof specific and placed near related claims?
-- Are likely, relevant objections answered without introducing unnecessary concerns?
-- Is CTA copy clear, action-oriented, and matched to the destination?
+- Does each section or FAQ have a useful remaining job, or should it be combined or deleted? Are meaningful objections answered without inventing concerns?
+- Is CTA copy clear and matched to the destination without redundant pricing? Are genuine discounts visually clear, preferably with an adjacent struck-through comparison price for the same quantity and applicable basis?
 - Is the page skimmable on mobile?
 - Is the customer-facing copy finished, with any essential factual questions kept in separate notes?

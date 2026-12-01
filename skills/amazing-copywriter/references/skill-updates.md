@@ -1,6 +1,6 @@
 # Check and update this installed skill
 
-At the start of each use, before substantive work, make one bounded GitHub update check. A nested repeat of the same skill in the current task does not need another check. The installed VERSION is the package version; do not infer versions from timestamps. A failed check is not proof the installed version is current.
+When the user requests an update, check the recorded GitHub source. The installed VERSION is the package version; do not infer versions from timestamps. A failed check is not proof the installed version is current.
 
 ## Source and baseline
 

@@ -12,13 +12,23 @@ Trace one chain from observed behavior to practical consequence to likely feelin
 
 ## Develop a campaign
 
-For open campaign work try 12 short situation sketches internally. Vary occasion, workaround, hidden cost, mistaken assumption, proof and objection. Include the buyer who likes the incumbent and the case for waiting. Do not make up research to meet a count. A supplied angle or narrow job takes precedence.
+### Round one. Pick the best case for buying
 
-Collapse two sketches if swapping their headlines leaves the same tension, argument and proof. Select up to three different arguments. For each, name the before state, change the buyer needs to believe, real feature or process that enables it, observable consequence, available proof and strongest reason to doubt it. If the mechanism is unknown, stay at the observed outcome or propose a demonstration for later verification. Never name an invented process to make ordinary features sound proprietary.
+For substantial open campaigns, compare at least two plausible buyers or decision situations within the audience. Sketch at least 12 distinct situations privately. Vary the trigger, workaround, cost of waiting, emotional payoff, credible alternative and objection. Include a satisfied non-buyer. Check the selling season, gifting occasion and timing of the incoming message. Never infer a sale, deadline, availability or delivery promise from the calendar. A locked audience, angle or headline stays fixed. Vary only the open decisions. Treat unobserved motives as hypotheses.
+
+Develop three to five genuinely different arguments. For each, connect a specific buyer and problem to the belief that must change, a product fact, a visible result, proof, the strongest doubt and a response. Merge interchangeable cases. Write at least two distinct headlines for each finalist. Do not invent evidence to fill a quota. If the brief supports fewer viable cases, say what ruled out the others.
+
+For a priced offer, use exact arithmetic to compare meaningful ways to express value. Check the total due, comparable normal price, dollar and percentage savings, cost per useful unit or outcome, relevant price thresholds, inclusions and genuine limits. Match quantity, currency, period and conditions. Use integer minor units or decimals and round only for display. Compare thresholds before rounding. A mixed set supports an average, not equal item prices. Show the full commitment alongside any average. A bonus with no established standalone value adds no dollars to savings. Keep only the frames that help this buyer decide.
 
 Choose on fit with traffic, relevance, evidence, distinctiveness and distance to action. Weak evidence vetoes a strong hook. Read one closely matched study and try a second that challenges the choice. Ask what breaks when product, price, trust or channel differs. Use the reasoning, close the example, then draft from this brief alone. Remove distinctive phrasing, borrowed story details and unsupported competitor comparisons. Prefer a plain answer over an analogy that distracts.
 
 For a requested outline, map each beat to the buyer's next question, evidence and transition. Expose one meaningful fork with a recommendation. Honor a requested stop. Otherwise write now. For a series, keep a shared promise and a ledger of what each installment has already established.
+
+### Round two. Beat the complete draft
+
+Keep the draft as the control. After writing it, find the most persuasive unused fact, the first skeptical stopping point and the strongest case for doing nothing. Write two fresh alternatives that could displace it. For each, supply a headline, opening, reason to believe, offer presentation and next action. A change of adjectives alone does not qualify. Try joining the strongest compatible benefit and value frame. Reject a combination if it dilutes the promise. Ask what the buyer can picture doing differently and why now.
+
+Give the independent editor the brief, evidence, constraints and finished asset before the rationale. Ask them to win the purchase with a better opening, argument and value presentation, and identify the tradeoff. If independent review is unavailable, run a separate skeptical pass and label it accurately. Use the same test for every version, including the original. Compare traffic fit, specific desire, credible proof, distinctiveness, value clarity and ease of action. A misleading claim, incompatible offer or broken lock disqualifies a candidate. Keep the control on a tie. Apply accepted changes through the body and CTA, then check the finished result against the best rejected approach. One competition is enough. Retain a compact decision and reversal condition for the member, never a transcript of private deliberation.
 
 ## Review as an editor
 

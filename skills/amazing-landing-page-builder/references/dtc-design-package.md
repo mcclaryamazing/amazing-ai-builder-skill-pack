@@ -21,7 +21,7 @@ Infer style, voice and audience emphasis from the supplied materials when possib
 Use Markdown, JSON or another maintainable format. Do not duplicate the same strategy across multiple mandatory schemas. Include:
 
 1. **Conversion brief:** audience/desire, emotional payoff, product-specific big idea, why ownership matters without a promotion, traffic/ad continuity, format and response path. Explain any meaningful departure from the defaults; apply the existing PDP gate when relevant.
-2. **Headline recommendation:** three distinct candidates, recommended H1 and short rationale. For listicles, the count and reason promise are in the main visible H1; include the compact distinct-reason map.
+2. **Headline recommendation:** show the chosen H1 and two distinct alternatives. Summarize why the strongest rival lost after the draft and rendered comparison, and what could change that choice. Keep the working exploration out of the shopper page. For listicles, the count and reason promise are in the main visible H1. Include the compact distinct-reason map.
 3. **Full page copy:** finished hero, introduction, sections/reasons, useful customer material, offer choices and CTAs, remaining buying questions and close. Keep sources/production notes outside copy unless a customer-facing citation belongs in the page.
 4. **Offer and interaction:** named packages, current supplied contents/quantities/prices/terms, recommendation basis, CTA destinations and selection states. Proposed offer changes remain proposals until the owner accepts them.
 5. **Visual system:** brand direction, typography, colors, whitespace and section rhythm, desktop/mobile behavior and exact image slots. Each image has a persuasive job and intended crop, size and alt text.

@@ -14,6 +14,14 @@ Use the actual audience and traffic stage when they differ from the cold-Meta de
 
 Apply [conversion-copy.md](conversion-copy.md), [listicle-playbook.md](listicle-playbook.md) where relevant and the master-copywriter principles in [dtc-visual-copy-system.md](dtc-visual-copy-system.md). Evaluate existing desire, specificity, a convincing reason why, reading momentum, offer clarity and the next action in the brand's voice. Use the seller's facts as the editorial inputs.
 
+## Compete against the rendered page
+
+For a new strategy or substantial rewrite, add this assignment to the same independent review before revealing the writer's choice.
+
+> Win this purchase against the page you just saw. Using the same buyer constraints, facts, offer and response path, write a competing headline, opening and value presentation. Explain the argument, which proof you would move into view, what you would give up and why that could earn more purchases. Identify where each first screen might lose the buyer. Respect locked wording and challenge only decisions that are open.
+
+The lead compares this proposal with the current page and best rejected alternative using the same criteria. Inspect the actual first screen of the strongest rival beside the control on phone and desktop. Check whether a skimmer sees the product, reason to care, offer and next action at the right moment for this format. Check the price basis, strike, actual amount and terms wherever prices appear. Adopt specific improvements or keep the original with reasons. Recheck changed areas and note any untested hypothesis. Complete this within the same review.
+
 ## Review judgment
 
 Use three connected lenses:

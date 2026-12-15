@@ -174,6 +174,6 @@ Use this before finalizing:
 - Does every feature become a benefit?
 - Is proof specific and placed near related claims?
 - Does each section or FAQ have a useful remaining job, or should it be combined or deleted? Are meaningful objections answered without inventing concerns?
-- Is CTA copy clear and matched to the destination without redundant pricing? Are genuine discounts visually clear, preferably with an adjacent struck-through comparison price for the same quantity and applicable basis?
+- Is CTA copy clear and matched to the destination? On sales pages, show a valid higher comparison price struck through beside the actual price, with a truthful label for the same quantity and terms. Respect channel limits and approved wording. If the basis is missing, equal, lower or inapplicable, omit the strike and the unsupported savings. Distinguish a component total from a former selling price. Show the actual amount due even when leading with an average.
 - Is the page skimmable on mobile?
 - Is the customer-facing copy finished, with any essential factual questions kept in separate notes?

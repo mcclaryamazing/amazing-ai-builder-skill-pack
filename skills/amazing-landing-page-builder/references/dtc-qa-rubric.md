@@ -39,6 +39,10 @@ Fix an invisible format, mismatched count, duplicate reasons, delayed product re
 
 ## Visual And Interaction Check
 
+For strategic work, compare the first screen and headings with the strongest rejected approach on desktop and phone. During the ensuing independent review, record the counterproposal, the deciding buyer benefit and the cost of the choice. Verify any seasonal hook fits the supplied occasion. Check that actual availability, deadlines and terms support the urgency.
+
+For priced offers, check [price and value](conversion-copy.md#price-and-value) at the hero, final offer and any sticky or selectable state. A valid higher comparison needs a visible strike, meaningful label and adjacent full price. Verify quantity, dollar savings, percent and any average independently. Remove stale or inapplicable comparisons. Include a case with no savings when dynamic pricing can reach it.
+
 Inspect real desktop/mobile rendering, not only HTML or source copy:
 
 - clear headline hierarchy, readable prose width, useful paragraph spacing and consistent section rhythm;

@@ -80,6 +80,21 @@ Stronger: “Make Tuesday feel worth setting the table for.”
 
 Develop the pleasure of an ordinary meal using the product's real design, materials and care details. Boldness can come from a fresh point of view rather than anxiety.
 
+## Challenge the page twice
+
+1. **Before writing.** For an open campaign, compare at least two plausible buyers or buying situations. Explore at least 12 distinct situations privately, including the customer's current workaround and reasons to wait. Check seasonal relevance, gift recipients and the message that earned the click. Build three to five genuinely different arguments, each connecting desire, product mechanism, proof, objection and action. Draft multiple headlines per finalist. Pick a provisional lead. Respect fixed decisions and work within real evidence if fewer distinct choices are viable.
+2. **After drafting.** Keep the complete draft as a control. Write two serious alternatives with a headline, opening, proof, price presentation and next step. Try an underused product fact and a different motive or combination of compatible strengths. Consider the strongest objection and what the customer would actually gain. Compare every version for traffic fit, desire, credibility, distinctiveness, value and ease of action. A broken lock or misleading implication rules it out. Keep the control if tied. Carry the winning argument through the whole page.
+
+When Copywriter has already done these rounds, use its comparison and challenge the page in the actual layout. The independent editor should see the rendered control before the rationale. Check the strongest alternative against it at phone and desktop widths. Re-render accepted changes. Record the decisive tradeoff and what evidence could reverse it. Do not launch a test, force a rewrite or repeat the full competition.
+
+## Price and value
+
+Use the member's applicable comparison or derive the same basket from current item prices. Match variant, quantity, market, currency, purchase cadence and eligibility. Distinguish a total of components from a documented former bundle price. An unpriced bonus contributes no invented savings. A crossed-out reference requires a real higher basis. If the basis is missing, equal, lower or for a different selection, suppress the comparison and dependent claims. Keep the actual price visible. Respect approved labels and channel constraints.
+
+Calculate in minor units or decimals. Savings equal comparison less price. Divide savings by comparison for the percentage. Divide price by the number of independently useful units for the average. Round only for display. Check strict thresholds on exact amounts and avoid rounding up a discount claim. Label a mixed bundle’s per-unit amount as an average. For example, a $59.99 set of three averages $20.00 when rounded. “Under $20 on average” is accurate before rounding, while “$19.99 each” misstates the total. Keep the full $59.99 prominent. For recurring offers distinguish introductory and renewal costs.
+
+Choose the frame that answers the buyer's obstacle. Show a valid higher reference with a visible strike beside the selling price and a readable text label. Do not rely on color or the strike alone. Share the same data and terms across hero, offer, sticky controls and selected variants. Recalculate on changes and verify against the actual cart before release. Never suggest the checkout itself will display an identical comparison unless verified.
+
 ## Write And Challenge The Draft
 
 Use the legends as complementary working lenses, not a list of names:

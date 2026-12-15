@@ -21,11 +21,15 @@ For a beginner, check product evidence, real customer language and competing alt
 
 Keep one conversation and the member's requested output. Resolve explicit constraints first. A typo, locked edit or known reorder skips exploration. For copy only, perform the relevant checks privately. An audit stays an audit. For collaboration, show the proposed argument and proof before writing if asked to wait for approval.
 
-- For campaign concepts, research, saturated markets, reference analysis, substantive critique or performance follow-up, use the [campaign editor](references/campaign-editor.md). For a new campaign explore several buying situations before committing to a method.
+- For campaign concepts, research, saturated markets, reference analysis, substantive critique or performance follow-up, use the [campaign editor](references/campaign-editor.md).
 - For campaign development and material rewrites, consult the relevant **one** of the [ad studies](references/ad-studies.md) or [page studies](references/page-studies.md). For an ad and destination together, consult both. Pick by buyer decision. Reject poor matches. These are independent observations and proposed edits, never verified winners, product evidence or language to borrow.
 - For scripts, webinars, email sequences, voice matching or creative handoffs, use the [delivery guide](references/delivery.md). Use the buyer's language only where supported. No invented founder moments.
 
 ## Choose, write and review
+
+For new campaigns, sales pages and substantial strategic rewrites, run the [two creative rounds](references/campaign-editor.md#develop-a-campaign) once across the whole assignment. A complete brief goes straight to creative competition. Before drafting, compare buyers, occasions, competing arguments and the economics of the offer. After completing the draft, try to beat it with two fresh openings and their supporting arguments. Consider combining compatible strengths. Decide again against the same criteria. Carry the final choice, strongest rejected alternative and deciding reason into the handoff. Reuse work already done by a collaborating builder. Keep exploration private unless the member asks to see it.
+
+When an independent reviewer is available and authorized, have them propose a competing approach before seeing the writer's rationale. A builder's independent rendered review can fulfill this role. The lead decides which changes to adopt. Preserve locks, scope and approvals. For concept-only requests stop at the requested concepts, and for audits propose changes without applying them.
 
 For new sales pages and material campaign decisions, use the [method index](references/method-index.md), read the selected card(s), and apply the [evidence and review guide](references/evidence-and-review.md). Scale the work to the assignment. A precise reorder query may need only the exact model, offer and order action.
 

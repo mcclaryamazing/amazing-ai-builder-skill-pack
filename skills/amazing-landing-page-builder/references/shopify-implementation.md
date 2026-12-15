@@ -207,6 +207,17 @@ Set page metadata as part of every landing-page install:
 
 Verify both Admin values and live rendered HTML. Shopify may briefly serve stale head tags; retry with cache-busting before assuming failure.
 
+## Required landing-page head check
+
+Apply this to every landing page, including standalone layouts, rebuilds and migrations. Compare a normal storefront page with the actual landing layout. Reuse the theme’s current brand settings and shared head snippets where possible. A custom layout must supply anything it bypasses.
+
+- Render one approved offer-specific title and meta description, the clean canonical URL and the intended search policy. Preserve the approved indexing choice. Keep price claims aligned with the current offer.
+- Include the store’s branded favicon (`rel="icon"`) and Apple touch icon (`rel="apple-touch-icon"`). Prefer the configured theme favicon and an approved high-resolution touch icon when available. Never assume a browser fallback or a requested resize proves the asset exists.
+- Include Open Graph site name, type, title, description, URL, image, dimensions and image alt text. Include X/Twitter card type, title, description, image and alt text. Use absolute HTTPS URLs, a campaign-specific image and `summary_large_image` for a large photo card.
+- Before launch, inspect the initial HTML and rendered browser head on the preview. After authorized publication repeat on the clean public URL without preview cookies or cache-busting parameters. Check the deployed theme, desktop and mobile title and branding, page-specific values, canonical destination, and missing, empty, conflicting or duplicate tags. Compare Admin values where supported. Distinguish browser extension badges from the actual favicon.
+- Fetch and decode both icon URLs and every distinct social image. Verify successful image responses, actual pixel dimensions, brand and content. Reject error pages, generic icons, stale artwork and inaccurate size declarations. Flag a low-resolution touch icon even if the URL requests a larger size.
+- Record the URL, title, indexing policy, tag results and image status and dimensions for each verified environment. Missing or broken required metadata or icons block a ready verdict. Fix within scope and retest, or report the exact gap. Keep live verification pending when only preview is authorized.
+
 ## Accessibility, Performance, And UX
 
 Use:
@@ -260,7 +271,7 @@ saved copy and image selections remain intact after code updates
 blank optional fields leave no empty checkmarks, icons or layout gaps
 FAQ and interactive controls work
 sticky CTA appears only where intended
-metadata and social preview tags are correct
+required landing-page head check passed, including decoded favicon, Apple touch icon and social images
 meaningful final images support zoom when included
 actual page buttons select the right items and quantities, and configured prices and terms match the presented offer without placing an order
 ```

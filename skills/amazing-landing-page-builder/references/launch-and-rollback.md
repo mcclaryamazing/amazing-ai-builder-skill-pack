@@ -135,7 +135,7 @@ Admin API mutations have no userErrors
 template suffix is correct
 images load from Shopify Files
 CSS and JS load from theme assets
-metadata and social tags are correct
+required landing-page head check in shopify-implementation.md passed on preview and again on the public URL after publication, including favicon, Apple touch icon and social cards
 CTAs point to correct product, variant, cart, checkout, quiz, form, or collection path
 published copy reflects the seller-approved page
 actual button paths and selected items, quantities, subtotal, discounts, shipping, guarantee, subscription, and eligibility agree with the approved offer where applicable

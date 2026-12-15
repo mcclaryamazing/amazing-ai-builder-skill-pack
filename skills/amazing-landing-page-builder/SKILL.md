@@ -130,6 +130,8 @@ Before any deploy, theme push, or Admin API mutation in the target Shopify repo:
 
 Before release, check that secrets are absent from frontend code, Liquid, Shopify metafields, documentation, screenshots, logs and commits. Keep credentials in the authorized private storage path.
 
+Every landing-page build must include and verify metadata, social cards, the branded favicon and Apple touch icon. Run the required landing-page head check in `references/shopify-implementation.md` on preview and again after authorized publication. Include evidence in the release report, even for standalone layouts.
+
 Read `references/launch-and-rollback.md` before any theme push, Admin API mutation, live preview, final QA, launch approval or rollback planning.
 
 Never touch live Shopify theme files without:

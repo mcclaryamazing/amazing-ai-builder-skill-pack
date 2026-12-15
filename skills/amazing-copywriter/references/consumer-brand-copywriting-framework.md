@@ -80,34 +80,11 @@ CTA rules:
 
 ## Meta Ad Copy And Ad-To-LP Match
 
-Meta copy should be retrieval-safe first and persuasive second.
+Inspect the actual placement. A clear visual can establish the product while the first line names a situation the buyer recognizes. Without a known visual, default to clear standalone copy with a concrete benefit. Test a direct lead against a relevant scene when both can carry the same promise. Avoid blind teasers and unsupported assumptions about platform ranking.
 
-Primary text structure:
-
-1. First 1-2 sentences: problem/desire + product category + core outcome.
-2. Next 1-2 sentences: benefit expansion and emotional payoff.
-3. Next 1-3 sentences: proof, scenario, or short story.
-4. Final line: CTA, with risk reversal only when relevant and available.
-
-First 200 characters:
-
-- Name the problem/desire.
-- Name the product category.
-- Include a concrete benefit.
-- Avoid metaphor-only openings.
-- Use plain terms a platform can classify.
-
-Headline:
-
-- Product category + primary benefit.
-- Short, clear, and aligned with primary text.
-- Use specificity when true: audience, timeframe, guarantee, offer.
-
-Description:
-
-- Reinforce benefit + proof.
-- Keep it brief.
-- Repeat the same semantic cluster naturally.
+1. Check what the buyer can see before expansion, with sound off and with any optional description missing. Make the situation or benefit understandable there. Explain the product and payoff promptly.
+2. Give the headline a second job, such as resolving the scene or naming the offer. Let primary text add a reason to believe. Use a description only if it adds value.
+3. Ask for the actual next step. Keep essential qualifications attached to the claim even if space is tight.
 
 Landing page match:
 

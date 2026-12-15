@@ -20,7 +20,7 @@ Do not try to manufacture desire. Identify the desire, frustration, identity, or
 
 Before writing, identify:
 
-- awareness level: unaware, problem-aware, solution-aware, product-aware, or brand-aware
+- awareness level: unaware, problem-aware, solution-aware, product-aware, most-aware or unknown (retain older labels as source input)
 - dominant desire or urgent job
 - language customers use for the problem and desired outcome
 - what the audience already believes
@@ -97,7 +97,7 @@ Maintain momentum with:
 
 Remove throat-clearing, repeated claims, and decorative stories that delay comprehension.
 
-## Edwards: Empathy, Transformation, And Response
+## Ray Edwards: Empathy, Transformation, And Response
 
 Use an empathy-led sequence when the audience needs emotional context:
 
@@ -113,7 +113,7 @@ Do not shame the customer, exaggerate the before-state, or promise a transformat
 
 ## Meta Ad-To-Landing-Page Continuity
 
-For paid landing pages with an unspecified traffic source, assume Meta paid-social cold prospecting. In that context, the visitor was interrupted in a feed and may not have been shopping for the category. The ad earned attention and the click; the landing page must preserve that momentum and complete the persuasion the ad did not have room to finish.
+When the brief identifies cold Meta prospecting, the visitor was interrupted in a feed and may not have been shopping for the category. The ad earned attention and the click; the landing page must preserve that momentum and complete the persuasion the ad did not have room to finish.
 
 Identify:
 
@@ -141,7 +141,7 @@ Choose based on the ad's angle, audience awareness, and remaining belief gap; no
 
 ### Meta Ads
 
-- Make the first lines identifiable: problem or desire, product category, and core benefit.
+- Use the opening and visible creative together to orient the buyer. When the visual is unknown, write a self-contained opening. Pay off curiosity quickly.
 - Use the hook to earn attention, then resolve it with product truth, proof, or offer.
 - Keep primary text, headline, description, and destination promise aligned.
 
@@ -179,10 +179,11 @@ Before drafting high-impact copy, produce or infer:
 ```json
 {
   "channel": "landing_page | meta_ad | product_page | email | social | content",
-  "traffic_source": "meta_paid_social",
-  "campaign_stage": "cold_prospecting",
+  "traffic_source": "supplied source or unknown",
+  "campaign_stage": "observed stage or unknown",
   "audience": "Who is most motivated to act",
-  "awareness_level": "unaware | problem_aware | solution_aware | product_aware | brand_aware",
+  "awareness_level": "unaware | problem_aware | solution_aware | product_aware | most_aware | unknown",
+  "market_sophistication": "Familiarity with this promise, evidence and confidence",
   "customer_problem_or_desire": "Specific pain, desire, job, or moment",
   "ad_or_message_angle": "Problem, curiosity, aspiration, mechanism, demonstration, comparison, offer, or proof",
   "big_idea": "One concrete organizing product truth",

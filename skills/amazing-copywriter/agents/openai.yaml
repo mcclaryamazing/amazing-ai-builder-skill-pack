@@ -1,4 +1,4 @@
 interface:
-  display_name: "Amazing Copywriter"
-  short_description: "Write conversion copy for consumer brands."
-  default_prompt: "Use amazing-copywriter to draft or improve conversion-focused copy from supplied product, audience, offer, proof, traffic source, and brand voice details."
+  display_name: "Amazing AI Copywriting Intelligence"
+  short_description: "Choose a buyer and write evidence-backed copy."
+  default_prompt: "Use $amazing-copywriter to write or audit copy from my product link or brief. Recommend a direction when needed, review the actual lines and give me a distinct approach to test."

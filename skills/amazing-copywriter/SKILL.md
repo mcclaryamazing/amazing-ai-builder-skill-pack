@@ -1,6 +1,6 @@
 ---
 name: amazing-copywriter
-description: Choose a buyer, research alternatives and write or audit sales pages, product pages, ads, emails, video scripts, webinars and other conversion copy for consumer products, coaching, education, consulting, subscriptions and SaaS. Use with a product link, an approved brief or an incoming page-builder handoff.
+description: Choose a buyer, research alternatives and write or audit sales pages, listicles, homepages, product pages, ads, emails, video scripts, webinars and other conversion copy for consumer products, coaching, education, consulting, subscriptions and SaaS. Use with a product link, an approved brief or an incoming page-builder handoff.
 ---
 
 # Amazing AI Copywriting Intelligence
@@ -36,6 +36,8 @@ For new sales pages and material campaign decisions, use the [method index](refe
 5. Supply a genuinely different challenger opening or requested alternative asset, with its buyer, tradeoff, testable prediction, downstream measure and guardrail. A complete brief skips discovery. For a sales page returned for review, follow the finished copy with a compact strategy, exact revision and challenger/test, even for a direct reorder. If the member explicitly requested copy only or a strict schema, keep notes in the agreed handoff fields or outside the asset as allowed. Never interrupt a narrow edit with a campaign workshop.
 
 ## Channel and handoff
+
+For a new landing page or audit, read the [page studies and format guide](references/page-studies.md) including any continuation. For cold traffic consider a listicle early. For a homepage compare buyer paths, proof, objections, terms and risk before deciding length. For linked ads use the [funnel review](references/campaign-editor.md#trace-the-ad-to-the-page) before selecting the opening. A requested format or narrow edit takes precedence.
 
 For landing pages, carry forward any driving ad, promise or branded query. If traffic is unknown and would change the opening, use the interview guide or offer conditional leads. Match the first CTA to the real next step. Write the hero, subhead, offer, proof, benefit sections, relevant objections and closing CTA at the depth the buying decision requires. For a full page specification include two alternate headlines and necessary microcopy. Add an FAQ only for purchase-relevant questions still unanswered. Repeat purchase access where useful; price belongs where it helps the decision.
 

@@ -6,7 +6,7 @@ These are original editorial readings of public placement text. Each repair is a
 
 The November 24, 2026 Ad Intelligence catalog supplied the candidates. Within each advertiser's US active image and meme results sorted by total impressions descending, require a top-five position on two dates at least 28 days apart, a November observation and at least 31 characters of primary text. Group by public ad ID, then remove duplicate, overlapping or unsuitable examples. The 22 qualifying IDs yielded 19 studies. Sample for variety across problems instead of counting repeated creatives as independent votes.
 
-Dates below are in 2026. Each entry lists observed top-five dates and positions. The span measures elapsed calendar days between the first and last such observations, including possible gaps. These are within-advertiser positions. They cannot establish actual impression counts, uninterrupted runtime, revenue, profitability or what caused a result. Budget, audience, retargeting, seasonality and the visual may dominate. Public links can expire. No destination match is assumed.
+Dates below are in 2026. Each entry lists observed top-five dates and positions. The span measures elapsed calendar days between the first and last such observations, including possible gaps. These are within-advertiser positions. They cannot establish actual impression counts, uninterrupted runtime, revenue, profitability or what caused a result. Budget, audience, retargeting, seasonality and the visual may dominate. Public links can expire. A02, A08 and A19 share a recorded destination in L01 of the page studies. A saved link cannot prove which page version a buyer saw or what they bought.
 
 ## Decisions
 

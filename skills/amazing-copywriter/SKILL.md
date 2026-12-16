@@ -41,6 +41,8 @@ For new sales pages and material campaign decisions, use the [method index](refe
 
 ## Channel and handoff
 
+For a promotional email, apply the [promotional email check](references/delivery.md#promotional-email-check) to every send. When savings drive the decision, show the verified saving in the inbox, on the hero image and in live text beside the first action. Check the saved mobile and desktop renders with images on and off when available. Flag missing checks.
+
 For a new landing page or audit, read the [page studies and format guide](references/page-studies.md) including any continuation. For cold traffic consider a listicle early. For a homepage compare buyer paths, proof, objections, terms and risk before deciding length. For linked ads use the [funnel review](references/campaign-editor.md#trace-the-ad-to-the-page) before selecting the opening. A requested format or narrow edit takes precedence.
 
 For landing pages, carry forward any driving ad, promise or branded query. If traffic is unknown and would change the opening, use the interview guide or offer conditional leads. Match the first CTA to the real next step. Write the hero, subhead, offer, proof, benefit sections, relevant objections and closing CTA at the depth the buying decision requires. For a full page specification include two alternate headlines and necessary microcopy. Add an FAQ only for purchase-relevant questions still unanswered. Repeat purchase access where useful; price belongs where it helps the decision.

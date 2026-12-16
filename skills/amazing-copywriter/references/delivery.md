@@ -16,3 +16,15 @@ Work out why each beat follows the last. A buyer notices a problem, tries a reme
 - **Email or launch series.** Assign each send an occasion, a still-open question and one response. Move from diagnosis to demonstration to objection to decision only as needed. Make the subject and preview complementary and fulfill both in the body. A reminder needs a real trigger. Suppress obsolete instructions for buyers when routing is part of the brief.
 
 Carry the originating promise through the destination and confirmation. For a handoff, include the exact approved lines, optional alternatives, required factual assets and unresolved questions in the caller's fields. Do not start production, change targeting or send anything.
+
+## Promotional email check
+
+Read each send as if it were the only one the shopper opens. For a warm list, ask what makes today worth a click. If savings are the strongest reason, test the following before handoff.
+
+1. **Verify the deal.** Check the normal price and its basis, quantities, free items, price paid, eligibility and real limits against the destination. Subtract in cents. A saving of $69.97 supports “nearly $70”. Keep the exact figure beside the price. Never round up a discount or invent a deadline, stock count or comparison price.
+2. **Read just the inbox.** Lead the subject with the saving or put it early enough to survive truncation. Use preview text for the product, price or occasion. A curiosity hook must still tell the reader why to open. Preserve approved lines and flag conflicts.
+3. **Look for three seconds on a phone.** Can a reader name the product, the deal and where to tap? Put a clear, high-contrast savings badge or headline on the linked hero. Keep products, counts and branding accurate. Check legibility at actual display size. Repeat the offer as editable text with a justified struck-through normal price, current price, exact saving and a specific first button before the longer story. Use useful alt text. With images blocked the offer and button must still work.
+4. **Earn the next click.** Give each reminder a different, concrete use or objection. Tie proof to the benefit and return to the same action. Check the image and buttons against the intended offer, tracking and availability. Review the buyer exclusions if in scope.
+5. **Verify what was saved.** For a designed Klaviyo email, favor reusable native drag-and-drop blocks unless the brief or a specific layout constraint requires custom HTML. Explain any tradeoff. Check sender, subject, preview, personalization fallback, footer, links and editable blocks in the campaign copy. Inspect mobile and desktop with images on and off. Record any unavailable view. Keep drafts unscheduled unless sending is separately authorized. Treat click lift and deliverability as questions for measurement.
+
+For a non-price campaign, apply the same visibility test to the primary benefit and its proof. A plain-text brief needs a strong first line and link, without an invented image or discount.

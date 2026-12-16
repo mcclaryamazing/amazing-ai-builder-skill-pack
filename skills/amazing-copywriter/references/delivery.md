@@ -17,6 +17,15 @@ Work out why each beat follows the last. A buyer notices a problem, tries a reme
 
 Carry the originating promise through the destination and confirmation. For a handoff, include the exact approved lines, optional alternatives, required factual assets and unresolved questions in the caller's fields. Do not start production, change targeting or send anything.
 
+## Occasion check
+
+Write the decision in the buyer’s words before drafting. For example, “Who is still on my Christmas list, and what would they actually use?” Treat inferred motives as hypotheses. Check that the occasion matters to this audience and that the offer is still relevant on the intended send date.
+
+- **Separate the buyer from the user.** For a gift, connect a recognizable person or habit to a verified product detail and a moment they would appreciate. “For the person who walks the dog after dark, this flashlight slips into a coat pocket and lights the path home.” Count who gets what. Distinguish four items for one household from four individually wrapped gifts.
+- **Challenge the opening.** Compare a direct solution to the shopper’s immediate problem with a recipient-led opening. Keep founder voice where it helps a decision. Cut a first-person anecdote if the reader has to translate it into a reason to give the gift.
+- **Read the body alone.** Hide the subject, image, badge and holiday greeting. Can the reader still tell why they are shopping now, who benefits and why this choice fits? If the same copy could run unchanged in an ordinary week, revise the opening, examples and action. For a series, give each send a distinct job, such as finishing a list, choosing for someone hard to buy for or deciding how to divide a bundle.
+- **Respect real timing.** A limited quantity supports an availability check. Verify delivery cutoffs, eligible destinations and service before implying arrival by a holiday. Without that evidence, focus on the buying decision and avoid countdowns or implied delivery guarantees.
+
 ## Promotional email check
 
 Read each send as if it were the only one the shopper opens. For a warm list, ask what makes today worth a click. If savings are the strongest reason, test the following before handoff.

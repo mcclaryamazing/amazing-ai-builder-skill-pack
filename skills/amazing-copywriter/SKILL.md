@@ -41,6 +41,8 @@ For new sales pages and material campaign decisions, use the [method index](refe
 
 ## Channel and handoff
 
+Before drafting promotional copy, name the buyer’s immediate decision, the occasion and who will use the product. Carry that decision through the body and action. For gifts, help the shopper picture a specific recipient enjoying each choice. Apply the [occasion check](references/delivery.md#occasion-check) even when the design and savings already work.
+
 For a promotional email, apply the [promotional email check](references/delivery.md#promotional-email-check) to every send. When savings drive the decision, show the verified saving in the inbox, on the hero image and in live text beside the first action. Check the saved mobile and desktop renders with images on and off when available. Flag missing checks.
 
 For a new landing page or audit, read the [page studies and format guide](references/page-studies.md) including any continuation. For cold traffic consider a listicle early. For a homepage compare buyer paths, proof, objections, terms and risk before deciding length. For linked ads use the [funnel review](references/campaign-editor.md#trace-the-ad-to-the-page) before selecting the opening. A requested format or narrow edit takes precedence.
